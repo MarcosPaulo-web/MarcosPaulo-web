@@ -1,7 +1,7 @@
 <h1 align="center">👋 Olá, eu sou o Marcos!</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=800&color=36BCF7&center=true&vCenter=true&width=550&lines=Desenvolvedor+Full+Stack;Focado+em+Frontend+Modernos;Usando+Angular;Usando+React;Usando+TypeScript;Usando+Java+e+Spring" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=800&color=36BCF7&center=true&vCenter=true&width=550&lines=Desenvolvedor+Full+Stack;Focado+em+Frontend;Usando+Angular;Usando+React;Usando+TypeScript;Usando+Java+e+Spring" />
 </p>
 
 ---
@@ -45,7 +45,6 @@ Especializado em desenvolvimento backend com Java/Spring e frontend moderno com 
 ## 📌 O que estou buscando atualmente?
 - Aprimorar habilidades em arquitetura limpa
 - Me aprofundar mais no ecossistema Angular e React
-- Melhorar práticas avançadas em testes e CI/CD
 
 ---
 
